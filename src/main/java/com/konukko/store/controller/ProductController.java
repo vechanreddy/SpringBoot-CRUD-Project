@@ -7,8 +7,8 @@ import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
-// import org.springframework.web.bind.annotation.RequestParam;
-import com.konukko.store.model.Product;
+
+import com.konukko.store.entity.Product;
 import com.konukko.store.service.ProductService;
 
 @RestController 
